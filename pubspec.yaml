@@ -52,6 +52,7 @@ dependencies:
   file_picker: ^8.1.2         # Folder and file selection on the PC
   path: ^1.9.0                # Safe file path manipulation
   crypto: ^3.0.5              # SHA-256 hash calculation
+  get_it: ^9.3.0
 
 dev_dependencies:
   flutter_test:
